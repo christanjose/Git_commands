@@ -1,0 +1,12 @@
+git --version
+git config --global user.name "Christan"
+git config --global user.email "christanjoseo4@gmail.com"
+git status 
+git init
+git add .
+git commint -m "message"
+git log
+git branch -m main
+git remote add origin (path url in github repositiry)
+git push -u origin main
+git clone (path url of repositiry)
